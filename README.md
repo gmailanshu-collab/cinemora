@@ -1,2 +1,0 @@
-# cinemora
-watch any movie
